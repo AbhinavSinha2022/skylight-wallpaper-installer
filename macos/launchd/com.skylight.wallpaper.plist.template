@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>{{LABEL}}</string>
+  <!-- Exec the bundled binary directly (not via `open`) so launchd's
+       EnvironmentVariables below are actually inherited by the process —
+       `open` hands the launch off to LaunchServices, which does not reliably
+       forward custom env vars from the launchd job to the target app. -->
+  <key>ProgramArguments</key>
+  <array>
+    <string>{{APP_PATH}}/Contents/MacOS/skylight-wallpaper</string>
+  </array>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>SKYLIGHT_URL</key>
+    <string>{{SKYLIGHT_URL}}</string>
+  </dict>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>KeepAlive</key>
+  <true/>
+  <key>ThrottleInterval</key>
+  <integer>10</integer>
+  <key>StandardOutPath</key>
+  <string>{{LOG_PATH}}</string>
+  <key>StandardErrorPath</key>
+  <string>{{LOG_PATH}}</string>
+</dict>
+</plist>

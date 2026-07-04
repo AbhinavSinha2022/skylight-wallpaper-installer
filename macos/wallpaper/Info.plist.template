@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleName</key>
+  <string>Skylight Wallpaper</string>
+  <key>CFBundleIdentifier</key>
+  <string>com.skylight.wallpaper</string>
+  <key>CFBundleExecutable</key>
+  <string>skylight-wallpaper</string>
+  <key>CFBundlePackageType</key>
+  <string>APPL</string>
+  <key>CFBundleShortVersionString</key>
+  <string>1.0</string>
+  <!-- No Dock icon, no menu bar — this is a background wallpaper renderer. -->
+  <key>LSUIElement</key>
+  <true/>
+  <!-- Without this, AppKit renders NSScreen.frame in points scaled for the
+       wrong DPI on mixed-DPI multi-monitor setups, offsetting/blanking the
+       window on the non-Retina display. -->
+  <key>NSHighResolutionCapable</key>
+  <true/>
+</dict>
+</plist>
