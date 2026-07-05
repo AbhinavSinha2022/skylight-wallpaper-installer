@@ -6,6 +6,8 @@ or Windows. One Docker Compose stack runs the server; a small native app
 renders it behind your desktop icons and above your usual wallpaper image.
 Everything restarts automatically at login and after crashes.
 
+![Skylight live wallpaper — real aircraft, satellites, and stars rendered in real time](assets/screenshot.png)
+
 Free end to end: no paid apps, no API keys, no account required. Uses the
 free [airplanes.live](https://airplanes.live/) API and, optionally, a free
 Cloudflare Quick Tunnel for a public URL.
